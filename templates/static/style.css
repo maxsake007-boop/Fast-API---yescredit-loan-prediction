@@ -1,0 +1,298 @@
+/* ===== ОБЩИЕ СТИЛИ ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; 
+    scroll-padding-top: 140px; 
+}
+
+/* ===== HEADER ===== */
+.header-main {
+    background-color: #ffffff;
+    border-bottom: 2px solid #e0e0e0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 20px 0; 
+}
+
+.navbar {
+    padding: 0; 
+}
+
+.main-title-1 {
+    margin: 0;
+    font-size: 60px; 
+    font-weight: bold;
+    color: #000000d7;
+    margin-left: 150px;
+}
+
+
+.main-title-2 {
+    margin: 0;
+    font-size: 60px; 
+    font-weight: bold;
+    color: #0f0f0f;
+}
+
+.logo-box {
+    background-color: #0d6efd; 
+    color: white;              
+    padding: 8px 20px; 
+    border-radius: 10px; 
+    display: inline-flex;      
+    align-items: center;       
+    justify-content: center;  
+    margin-right: 5px;
+    font-size: 48px; 
+}
+
+
+
+
+/* Навигационное меню */
+.nav {
+    gap: 60px;
+    align-items: center;
+    position: absolute;
+    left: 50%; 
+    transform: translateX(-50%); 
+}
+.nav-item {
+    list-style: none;
+}
+
+
+
+.nav-link {
+    color: #0044ff;
+    font-size: 24px;  
+    font-weight: 700; 
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.nav-link:hover {
+    color: #0d6efd;
+    background-color: #f0f4ff;
+    transform: translateY(-2px);
+}
+
+
+/* ===== HERO СЕКЦИЯ ===== */
+
+.hero-section {
+    margin-top: 120px; 
+}
+
+
+
+.hero-section h2 {
+    margin-left: 180px;
+    margin-top: 50px;
+    font-size: 70px;
+    font-weight: bold;
+}
+
+.hero-section h3 {
+    margin-left: 180px;
+    margin-top: 20px;
+    font-size: 30px;
+    font-weight: bold;
+    color: grey;
+}
+
+.gradient-text {
+    color: rgb(34, 54, 235);
+}
+
+.img-1 {
+    margin-left: 180px;
+    margin-top: 50px;
+    width: 600px;
+    height: 400px;
+    border-radius: 20px;
+}
+
+/* ===== СЕКЦИЯ "О НАС" ===== */
+.about-container {
+    margin-top: 290px;  
+    background: linear-gradient(135deg, #0d6efd 0%, #2196f3 50%, #00d4ff 100%);
+}
+
+.first-container {
+    margin-top: 500px;
+}
+
+.box-1 {
+    width: 300px;
+    height: 170px;
+    background-color: #ffffff;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.p-1 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    color: #0d59fd;
+}
+
+.main-title-2 {
+    margin-top: 20px;
+    font-size: 40px;
+    font-weight: bold;
+    color: #dfc6c696;
+    text-align: center;
+}
+
+.logo-box-2 {
+    background-color: #0d6efd; 
+    color: white;              
+    padding: 5px 15px;         
+    border-radius: 8px;        
+    display: inline-flex;      
+    align-items: center;       
+    justify-content: center;  
+    margin-right: 2px;         
+}
+
+.p-2 {
+    text-align: center;
+    font-size: 20px;
+    color: #ffffff;
+    margin-left: 200px;
+    margin-right: 200px;
+    margin-top: 30px;
+    margin-bottom: 100px;
+    font-weight: bold;
+}
+
+/* ===== КАРТОЧКИ ===== */
+.my-custom-card {
+    margin-top: 40px;
+    width: 500px;
+    height: 300px;
+    flex: 0 0 auto; 
+    border-radius: 20px;
+    border: none;
+}
+
+.card-title {
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #0d59fd;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background-color: #16191d;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+
+
+
+
+/* ===== АНИМАЦИИ ===== */
+
+/* Появление справа */
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.image-side img {
+    animation: fadeInRight 1s ease-out forwards;
+}
+
+/* Появление слева */
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.text-side h2 {
+    animation: fadeInLeft 1s ease-out forwards;
+}
+
+.text-side h3 {
+    animation: fadeInLeft 1.2s ease-out forwards;
+}
+
+/* Появление сверху */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Анимация логотипа */
+.main-title {
+    animation: fadeInLeft 0.8s ease-out forwards;
+}
+
+/* Анимация пунктов меню */
+.nav-item {
+    opacity: 0;
+    animation: fadeInDown 0.5s ease-out forwards;
+}
+
+.nav-item:nth-child(1) { animation-delay: 0.1s; }
+.nav-item:nth-child(2) { animation-delay: 0.2s; }
+.nav-item:nth-child(3) { animation-delay: 0.3s; }
+.nav-item:nth-child(4) { animation-delay: 0.4s; }   
+
+
+
+
+.card {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    
+}
+
+
+.card.shadow:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.4),
+                0 0 60px rgba(59, 130, 246, 0.3) !important;
+}  
+
+
+
+
+
+
+

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis Result | YesCredit</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs" type="module"></script>
+
+    <style>
+        body {
+            background-color: #f0f2f5;
+            margin: 0;
+            overflow-x: hidden; /* Prevent horizontal scroll due to animations */
+        }
+
+        .wrapper {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Main Card */
+        .result-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+            transition: all 0.4s ease;
+            border: none;
+            z-index: 10;
+        }
+
+        /* Hover Effect */
+        .result-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px rgba(13, 110, 253, 0.3) !important;
+        }
+
+        .result-box {
+            border-radius: 12px;
+            padding: 25px;
+            margin: 20px 0;
+            font-weight: 500;
+        }
+
+        .result-bad { background-color: #fff1f0; border: 1px solid #ffa39e; color: #cf1322; }
+        .result-good { background-color: #f6ffed; border: 1px solid #b7eb8f; color: #389e0d; }
+
+        .btn-custom {
+            background-color: #1134ff;
+            color: white;
+            border-radius: 10px;
+            padding: 12px 30px;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .btn-custom:hover { background-color: #001485; color: white; }
+
+        .animation-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="container">
+            <div class="row align-items-center justify-content-center">
+
+                <div class="col-lg-3 animation-side text-center">
+                    <dotlottie-player
+                        src="{{ url_for('static', path='animations/Fintech.json') }}"
+                        background="transparent"
+                        speed="1"
+                        style="width: 800px; height: auto; margin-left: -400px; margin-bottom: 200px;"
+                        loop
+                        autoplay>
+                    </dotlottie-player>
+                </div>
+
+                <div class="col-lg-5 col-md-8">
+                    <div class="result-card shadow mx-auto">
+                        <h2 class="fw-bold mb-4" style="color: #333;">Analysis Result</h2>
+
+                        <div class="result-box {% if prediction == 1 %}result-good{% else %}result-bad{% endif %}">
+                            {{ result }}
+                        </div>
+
+                        <div class="mt-4">
+                            <a href="/" class="btn-custom shadow-sm">Back to Home</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 animation-side text-center">
+                    <dotlottie-player 
+                        src="{{ url_for('static', path='animations/Brokers Icon001.json') }}" 
+                        background="transparent" 
+                        speed="1" 
+                        style="width: 600px; height: auto;" 
+                        loop 
+                        autoplay>
+                    </dotlottie-player>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
